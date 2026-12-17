@@ -1,0 +1,5 @@
+target/
+data/
+.git/
+*.bat
+.DS_Store
